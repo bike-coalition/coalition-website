@@ -10,6 +10,8 @@
 /* Let the block fill its Squarespace section edge to edge, with no section padding or grid placement. */
 section.page-section:has(.bc-egg){min-height:0!important}
 section.page-section:has(.bc-egg) .section-border,section.page-section:has(.bc-egg) .section-background{min-height:0!important}
+/* The banner above ends in a curve that shows this section's own background: make it Teal Green to match the block (v0.20.1). */
+section.page-section:has(.bc-egg) .section-background{background:var(--bc-teal-green,#226550)!important}
 section.page-section:has(.bc-egg) .section-divider-display{display:none!important}
 section.page-section:has(.bc-egg) .content-wrapper{padding:0!important}
 section.page-section:has(.bc-egg) .content{max-width:none!important;width:100%!important;padding:0!important}
