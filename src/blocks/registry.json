@@ -376,6 +376,29 @@
         "tag": "v0.19.3",
         "status": "live since November 24, 2026; v0.19.3 (bigger helmet photo) live the same day (docs/pages/clinics-build.md)"
       }
+    },
+    {
+      "file": "src/blocks/ebikes/gift-guide.html",
+      "title": "E-Bikes: holiday gift guide (with Upway)",
+      "squarespace_block_id": [
+        "block-yui_3_17_2_1_1797638738373_2344"
+      ],
+      "pages": [
+        "/e-bikes"
+      ],
+      "location": "section 1 (under the banner)",
+      "bytes": 5823,
+      "has_css": false,
+      "has_js": false,
+      "external": [
+        "https://cdn.jsdelivr.net",
+        "https://fonts.googleapis.com"
+      ],
+      "styles": "src/blocks/ebikes/gift-guide.css",
+      "jsdelivr": {
+        "tag": "v0.20.1",
+        "status": "live since 2026-12-18; the PDF is at /s/ebike-holiday-gift-guide.pdf"
+      }
     }
   ]
 }
