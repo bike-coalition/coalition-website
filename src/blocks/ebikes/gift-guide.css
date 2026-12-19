@@ -1,7 +1,7 @@
 /*
   E-Bikes page (/e-bikes): the Bike Coalition x Upway e-bike holiday gift guide, one Code block in its own section (December 2026).
   Markup: src/blocks/ebikes/gift-guide.html (pasted in a Squarespace Code block). No script.
-  The guide PDF and its cover image come from jsDelivr at the same tag (files/ and img/).
+  The guide's cover image comes from jsDelivr at the same tag (img/). The PDF itself is in Squarespace's file storage.
   Layout: the words on the left (headline, lead, what's inside, buttons) and the guide's cover on the right, centered as one pair.
   Under 760 px it stacks: headline and lead, then the cover, then what's inside and the buttons.
   Brand colors come from src/tokens.css, with the same hex as fallback. Every rule is scoped under .bc-egg.
