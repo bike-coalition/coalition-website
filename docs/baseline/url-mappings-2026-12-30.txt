@@ -1,0 +1,15 @@
+# Squarespace Settings > Developer Tools > URL Mappings, as found on December 30, 2026 (before the old-site redirects were added)
+/join -> /newsletter 301
+/learn -> /classes 301
+/events -> /calendar 301
+/full-calendar -> /calendar 301
+/volunteers -> /volunteer 301
+/bike-clubs -> /clubs 301
+/smart-cycling -> /full-calendar?category=Smart%20Cycling 301
+/gala -> /calendar/golden-gear-gala 302
+/full-calendar/golden-gear-awards -> /calendar/golden-gear-gala 302
+/ebike-classifications-and-laws -> /e-bikes 301
+/resources/be-safe-follow-the-rules -> /safety-tips 301
+/full-calendar/ciclosdias-1 -> /ciclosdias-signup-form 301
+/poolparty -> /calendar/memorial-day-pool-party 301
+/ciclosdias -> /calendar/ciclosdias-san-ysidro 301
